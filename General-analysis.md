@@ -9,7 +9,7 @@ The sources frequently compare Metal Slug to other iconic games in the genre:
 
 • Other titles: The sources also mention Midnight Resistance, Contra: Hard Corps, Contra III (also known as Super Probotector), and Shattered Soldier as similar or notable games within the same genre.
 
-**History of the Game:**
+###  **History of the Game:**
 
 **Original Creators and Development:**
 
