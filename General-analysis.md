@@ -8,7 +8,7 @@ The sources frequently compare Metal Slug to other iconic games in the genre:
 
 **• Contra:** Often cited as the game's primary contemporary and influence.
 
-**• GunForce 2: ** This game served as a direct inspiration for Metal Slug; in fact, they were developed by almost the same team.
+**• GunForce 2:** This game served as a direct inspiration for Metal Slug; in fact, they were developed by almost the same team.
 
 **• Gunstar Heroes:** Some players find the style of Metal Slug more reminiscent of this title than of Contra.
 
