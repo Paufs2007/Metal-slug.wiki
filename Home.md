@@ -6,7 +6,7 @@ Metal-slug is a shooter focused on the war between "the regular army" and "the r
 
 ***
 Emma Riera: Emma-Riera
-Aiden Jake: AidenJake 
+Aidan Jake: AidanJake 
 Pau Fornons: Paufs2007
 Bernat Déu:  
 
