@@ -14,8 +14,6 @@ Group Members:
 
 > Bernat Déu: Bernatusac
 
-
-***
 ## ÍNDEX
 1. General Analysis
 2. Design
