@@ -1,3 +1,5 @@
-Welcome to the Metal-slug wiki!
+### _METAL-SLUG_
+***
 
-![My Unicorn](https://github.com/unicorn.png)
+
+
