@@ -1,9 +1,9 @@
-Metal Slug is primarily classified as a Run'n gun. The sources also describe it as a Shoot 'em Up (Matamarcianos) and a side-view shooter (disparos de vista lateral). It is known for its high-octane action, massive bosses, and a distinct sense of humor reflected in its cartoonish animations.
+Metal Slug is primarily classified as a Run'n gun. The sources also describe it as a Shoot 'em Up and a side-view shooter. It is known for its high-octane action, massive bosses, and a distinct sense of humor reflected in its cartoonish animations.
 The sources frequently compare Metal Slug to other iconic games in the genre:
 
 • Contra: Often cited as the game's primary contemporary and influence.
 
-• GunForce 2 (GeoStorm): This game served as a direct inspiration for Metal Slug; in fact, they were developed by almost the same team.
+• GunForce 2: This game served as a direct inspiration for Metal Slug; in fact, they were developed by almost the same team.
 
 • Gunstar Heroes: Some players find the style of Metal Slug more reminiscent of this title than of Contra.
 
