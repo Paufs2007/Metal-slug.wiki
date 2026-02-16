@@ -11,31 +11,38 @@ The sources frequently compare Metal Slug to other iconic games in the genre:
 
 **History of the Game:**
 
-**Original Creators:**
+**Original Creators and Development:**
 
-The game was developed by Nazca Corporation. This company was formed as a split from Irem, and they utilized their experience from working on GunForce 2 to push the limits of what they had previously achieved. Key individuals involved in the creation of the game include:
+The game was developed by Nazca Corporation, a company formed by former employees of Irem. The team used their experience on games like GunForce II to push the technical limits of the Neo Geo hardware.
 
-• Designers: Kazuma Kujo, Meheer, T. Ouki, and Akio Susumu.
+• Key Staff: The project was produced by Takashi Nishiyama and Eiichirō Oda. It was designed by Kazuma Kujo and Meeher, with additional design work by T. Ouki and Akio Susumu. The iconic soundtrack was composed by Takushi Hiyamuta.
 
-• Producers: Takashi Nishiyama and Eiichirō Oda.
+• Evolution of the Concept: Originally, the game was slower-paced and focused solely on players controlling the SV-001 tank rather than soldiers. It was heavily overhauled after poor responses during location tests to include more platforming elements and the soldier characters Marco and Tarma.
 
-• Composer: Takushi Hiyamuta.
+• Technical Achievement: Released on the Neo Geo AES, which was often called the "Ferrari" of home systems, the game utilized a massive 193-megabit cartridge to deliver high-quality hand-drawn animations and detailed backgrounds.
 
-**Release Date:**
+**Initial Release Dates (1996):**
 
-Metal Slug was originally released in 1996 for the MVS (Multi Video System) arcade platform. Specific release dates provided for the various initial versions include:
+The game debuted in 1996 across three primary Neo Geo formats:
 
-• Arcade: April 18 or 19, 1996.
+• Arcade (MVS): April 18 or 19, 1996.
 
-• Neo Geo (Home System/AES): May 24, 1996.
+• Neo Geo AES (Home System): May 24, 1996.
 
 • Neo Geo CD: July 5, 1996.
 
-**History of Versions and Platforms:**
+**History of Versions and Ports:**
 
-Following its success in the arcades and on the Neo Geo (often referred to as the "Ferrari of home systems" due to its power), the game was ported to numerous platforms over the years:
-• Early Consoles: It arrived on the Sega Saturn in April 1997 and the PlayStation in August 1997 (though the PlayStation version is noted to be inferior).
-• Digital and Modern Releases: The game was later released for Microsoft Windows, the Wii Virtual Console (2008), and Xbox 360.
-• Cancelled Versions: There were plans for a Game Boy Advance version by Atari and SNK Playmore that were ultimately cancelled, though a unique title, Metal Slug Advance, was eventually released for that system.
-• Compilations: The original game is also featured in the Metal Slug Anthology for the PSP and Wii.
-The success of the first game led to an extensive franchise, including Metal Slug 2, Metal Slug X, and several other sequels up to Metal Slug 7 and mobile versions.
+Following its arcade success, Metal Slug was ported to numerous platforms, often with new features:
+
+• Early Ports (1997): It was released for the Sega Saturn (April 1997), which required a 1 MB RAM expansion cartridge to handle the heavy animations. A PlayStation port followed in August 1997, developed by Ukiyotei.
+
+• Unique Game Modes: The Neo Geo CD and Saturn versions introduced a "Combat School" mode, while the PlayStation version included "Another Story" (plot-based minigames) and an art gallery.
+
+• Compilations: The game is featured in the Metal Slug Anthology (Wii, PS2, PSP) and SNK Arcade Classics Vol. 1.
+
+• Modern Platforms: It has been re-released digitally for Microsoft Windows (Steam), the Wii Virtual Console, PlayStation Network, and through the Arcade Archives series on PS4, Xbox One, and Nintendo Switch.
+
+• Mobile: A wireless version was released for iOS and Android in 2012 by DotEmu.
+
+• Cancelled Versions: A version for the Game Boy Advance was announced by SNK Playmore and Atari but was eventually cancelled.
