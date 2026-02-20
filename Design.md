@@ -1,1 +1,8 @@
-Welcome to the Metal-slug wiki!
+## narrative structure
+
+## analysis of each level
+
+## gameplay
+
+## controls
+
