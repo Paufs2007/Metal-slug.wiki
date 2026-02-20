@@ -1,7 +1,7 @@
 # Page Content:
-1. [Genre and similar games](https://github.com/Paufs2007/Metal-slug/wiki/General-analysis/_edit#genre-and-similar-games)
+1. [Genre and similar games](https://github.com/Paufs2007/Metal-slug/wiki/General-analysis#genre-and-similar-games)
 
-2. [History of the Game](https://github.com/Paufs2007/Metal-slug/wiki/General-analysis/_edit#history-of-the-game)
+2. [History of the Game](https://github.com/Paufs2007/Metal-slug/wiki/General-analysis#history-of-the-game)
 
 
 # **Genre and similar games:**
