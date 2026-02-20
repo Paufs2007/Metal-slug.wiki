@@ -8,15 +8,15 @@
 
 
 [Metal Slug](https://en.wikipedia.org/wiki/Metal_Slug_(1996_video_game)) is primarily classified as a [Run'n gun](https://en.wikipedia.org/wiki/Shoot_%27em_up#Run_and_gun). But it also falls into a [Shoot 'em Up](https://en.wikipedia.org/wiki/Shoot_%27em_up) and a [side-view shooter](https://en.wikipedia.org/wiki/Shoot_%27em_up#Scrolling_shooters). It is known for its high-octane action, massive bosses, and a distinct sense of humor reflected in its cartoonish animations.
-The sources frequently compare Metal Slug to other iconic games in the genre:
+Metal Slug is frequently compared to other iconic games in the genre:
 
-**• Contra:** Often cited as the game's primary contemporary and influence.
+[**• Contra:**](https://en.wikipedia.org/wiki/Contra_(video_game)) Often cited as the game's primary contemporary and influence.
 
-**• GunForce 2:** This game served as a direct inspiration for Metal Slug; in fact, they were developed by almost the same team.
+[**• GunForce 2:**](https://en.wikipedia.org/wiki/GunForce_II) This game served as a direct inspiration for Metal Slug; in fact, they were developed by almost the same team.
 
-**• Gunstar Heroes:** Some players find the style of Metal Slug more reminiscent of this title than of Contra.
+[**• Gunstar Heroes:**](https://en.wikipedia.org/wiki/Gunstar_Heroes) Some players find the style of Metal Slug more reminiscent of this title than of Contra.
 
-**• Other titles:** The sources also mention Midnight Resistance, Contra: Hard Corps, Contra III (also known as Super Probotector), and Shattered Soldier as similar or notable games within the same genre.
+**• Other titles:** Other less relevant inspirations were [Midnight Resistance](https://en.wikipedia.org/wiki/Midnight_Resistance), [Contra: Hard Corps](https://en.wikipedia.org/wiki/Contra:_Hard_Corps), [Contra III](https://en.wikipedia.org/wiki/Contra_III:_The_Alien_Wars) as similar and notable games within the same genre.
 
 ##  **History of the Game:**
 
