@@ -21,17 +21,19 @@
 
 ### arcade: 
 
-character: Moving to the left and the right is done with the joystick, all the other actions are done with 4 diferent buttons. 
-* A: Sh
+character: Moving to the left and the right is done with the joystick, all the other actions are done with 4 different buttons. 
+* A: Shoot
+* B: Jump
+* C: Grenades (limited ammo)
 
-vehcle: Moving to the left and the right is done with the joystick, all the other actions are done with 4 diferent buttons.
+Vehicle: Moving to the left and the right is done with the joystick, all the other actions are done with 4 different buttons.
 * A: Vulcan cannon 
 * B: Jump
 * C: Cannon (limited ammo)
 
-### sega saturn:
+### our version: 
 
-### Neo geo:
+
 
 
 
