@@ -24,6 +24,7 @@ Group Members:
 
 **3·** [UI](https://github.com/Paufs2007/Metal-slug/wiki/UI).
 >**3,1·** [Starting sequence](https://github.com/Paufs2007/Metal-slug/wiki/UI#starting-sequence).
+
 >**3,2·** [HUD](https://github.com/Paufs2007/Metal-slug/wiki/UI#HUD).
 
 **4·** [Audio](https://github.com/Paufs2007/Metal-slug/wiki/Audio).
