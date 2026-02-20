@@ -22,4 +22,4 @@ Group Members:
 2. [Design](https://github.com/Paufs2007/Metal-slug/wiki/Design)
 3. [UI](https://github.com/Paufs2007/Metal-slug/wiki/UI)
 4. [Audio](https://github.com/Paufs2007/Metal-slug/wiki/Audio)
-5. [Arts](https://github.com/Paufs2007/Metal-slug/wiki/Art)
+5. [Art](https://github.com/Paufs2007/Metal-slug/wiki/Art)
