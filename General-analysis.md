@@ -1,6 +1,10 @@
-## **Genre and similar games:**
+# Page Content:
+1. [Genre and similar games](https://github.com/Paufs2007/Metal-slug/wiki/General-analysis/_edit#genre-and-similar-games)
 
-***
+2. [History of the Game](https://github.com/Paufs2007/Metal-slug/wiki/General-analysis/_edit#history-of-the-game)
+
+
+# **Genre and similar games:**
 
 
 Metal Slug is primarily classified as a Run'n gun. The sources also describe it as a Shoot 'em Up and a side-view shooter. It is known for its high-octane action, massive bosses, and a distinct sense of humor reflected in its cartoonish animations.
@@ -15,7 +19,6 @@ The sources frequently compare Metal Slug to other iconic games in the genre:
 **• Other titles:** The sources also mention Midnight Resistance, Contra: Hard Corps, Contra III (also known as Super Probotector), and Shattered Soldier as similar or notable games within the same genre.
 
 ##  **History of the Game:**
-***
 
 ### **Original Creators and Development:**
 
