@@ -22,9 +22,9 @@ Metal Slug is frequently compared to other iconic games in the genre:
 
 ### **Original Creators and Development:**
 
-The game was developed by Nazca Corporation, a company formed by former employees of Irem. The team used their experience on games like GunForce II to push the technical limits of the Neo Geo hardware.
+The game was developed by [Nazca Corporation](https://en.wikipedia.org/wiki/Nazca_Corporation), a company formed by former employees of [Irem](https://en.wikipedia.org/wiki/Irem). The team used their experience on games like [GunForce 2](https://en.wikipedia.org/wiki/GunForce_II) to push the technical limits of the [Neo Geo hardware](https://en.wikipedia.org/wiki/Neo_Geo_CD).
 
-**• Key Staff:** The project was produced by Takashi Nishiyama and Eiichirō Oda. It was designed by Kazuma Kujo and Meeher, with additional design work by T. Ouki and Akio Susumu. The iconic soundtrack was composed by Takushi Hiyamuta.
+**• Key Staff:** The project was produced by Takashi Nishiyama. It was designed by Kazuma Kujo and Meeher, with additional design work by T. Ouki and Akio Susumu. The iconic soundtrack was composed by Takushi Hiyamuta.
 
 **• Evolution of the Concept:** Originally, the game was slower-paced and focused solely on players controlling the SV-001 tank rather than soldiers. It was heavily overhauled after poor responses during location tests to include more platforming elements and the soldier characters Marco and Tarma.
 
