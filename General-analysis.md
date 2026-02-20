@@ -7,7 +7,7 @@
 # **Genre and similar games:**
 
 
-Metal Slug is primarily classified as a Run'n gun. The sources also describe it as a Shoot 'em Up and a side-view shooter. It is known for its high-octane action, massive bosses, and a distinct sense of humor reflected in its cartoonish animations.
+[Metal Slug](https://en.wikipedia.org/wiki/Metal_Slug_(1996_video_game)) is primarily classified as a [Run'n gun](https://en.wikipedia.org/wiki/Shoot_%27em_up#Run_and_gun). But it also falls into a [Shoot 'em Up](https://en.wikipedia.org/wiki/Shoot_%27em_up) and a [side-view shooter](https://en.wikipedia.org/wiki/Shoot_%27em_up#Scrolling_shooters). It is known for its high-octane action, massive bosses, and a distinct sense of humor reflected in its cartoonish animations.
 The sources frequently compare Metal Slug to other iconic games in the genre:
 
 **• Contra:** Often cited as the game's primary contemporary and influence.
