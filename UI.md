@@ -7,3 +7,4 @@ finally, it shows the shell being loaded into the main canon from the inside and
 <img width="960" height="540" alt="Game Title" src="https://github.com/user-attachments/assets/65a45319-539e-40ef-98ee-b37c9da213d0" />
 If you don't press anything for some time, a video starts playing showing perfect gameplay while the blinking INSERT COIN message is replaced by "PUSH P1 OR P2 START!", when the video ends, the top 10 high scores are shown and the whole sequence loops.
 <img width="960" height="540" alt="High Scores" src="https://github.com/user-attachments/assets/81fc7ad6-df02-4c72-93f7-2d54d641814d" />
+# Gameplay HUD
