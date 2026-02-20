@@ -18,16 +18,16 @@ Group Members:
 ***
 
 ### ÍNDEX
-**1·** [General Analysis](https://github.com/Paufs2007/Metal-slug/wiki/General-analysis).
+**1·** [General Analysis](https://github.com/Paufs2007/Metal-slug/wiki/General-analysis)
 
-**2·** [Design](https://github.com/Paufs2007/Metal-slug/wiki/Design).
+**2·** [Design](https://github.com/Paufs2007/Metal-slug/wiki/Design)
 
-**3·** [UI](https://github.com/Paufs2007/Metal-slug/wiki/UI).
->**3,1·** [Starting sequence](https://github.com/Paufs2007/Metal-slug/wiki/UI#starting-sequence).
+**3·** [UI](https://github.com/Paufs2007/Metal-slug/wiki/UI)
+>**3,1·** [Starting sequence](https://github.com/Paufs2007/Metal-slug/wiki/UI#starting-sequence)
 
->**3,2·** [HUD](https://github.com/Paufs2007/Metal-slug/wiki/UI#HUD).
+>**3,2·** [HUD](https://github.com/Paufs2007/Metal-slug/wiki/UI#HUD)
 
-**4·** [Audio](https://github.com/Paufs2007/Metal-slug/wiki/Audio).
+**4·** [Audio](https://github.com/Paufs2007/Metal-slug/wiki/Audio)
 
-**5·** [Art](https://github.com/Paufs2007/Metal-slug/wiki/Art).
+**5·** [Art](https://github.com/Paufs2007/Metal-slug/wiki/Art)
 
