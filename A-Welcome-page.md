@@ -19,7 +19,7 @@ Group Members:
 
 ### ÍNDEX
 1. [General Analysis](https://github.com/Paufs2007/Metal-slug/wiki/General-analysis)
-2. Design
-3. Ui
-4. Audio
-5. Art
+2. [Design](https://github.com/Paufs2007/Metal-slug/wiki/Design)
+3. [UI](https://github.com/Paufs2007/Metal-slug/wiki/UI)
+4. [Audio](https://github.com/Paufs2007/Metal-slug/wiki/Audio)
+5. [Arts](https://github.com/Paufs2007/Metal-slug/wiki/Art)
