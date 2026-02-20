@@ -18,7 +18,7 @@ Group Members:
 ***
 
 ### ÍNDEX
-1. General Analysis
+1. [General Analysis](https://github.com/Paufs2007/Metal-slug/wiki/General-analysis)
 2. Design
 3. Ui
 4. Audio
