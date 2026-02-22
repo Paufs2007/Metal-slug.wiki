@@ -5,12 +5,12 @@ Then the difficulty level and the coins inserted are displayed at the bottom, a 
 <img style="width: 50%; height: auto;" alt="Crane up" src="https://github.com/Paufs2007/Metal-slug/blob/main/Metal%20Slug%20Intro%20Sequence/Crane%20up.png" />
 finally, it shows the shell being loaded into the main canon from the inside and the canon shooting from the outside, the shot works as a transition to a wall inpacted by the shot and the title of the game ("SUPER VEHICLE-001 METAL SLUG TM") slides into frame, followed by "© 1996 NAZCA CORPORATION". 
 <img style="width: 50%; height: auto;" alt="Game Title" src="https://github.com/Paufs2007/Metal-slug/blob/main/Metal%20Slug%20Intro%20Sequence/Game%20Title.png" />
-If you don't press anything for some time, a video starts playing showing perfect gameplay while the blinking INSERT COIN message is replaced by "PUSH P1 OR P2 START!", when the video ends, the top 10 high scores are shown and the whole sequence loops.
+If you don't press anything for some time, a video starts playing showing perfect gameplay while the blinking INSERT COIN message is replaced by "PUSH P1 OR P2 START!".
+<img style="width: 50%; height: auto;" alt="Gameplay" src="https://github.com/Paufs2007/Metal-slug/blob/main/Metal%20Slug%20Intro%20Sequence/Gameplay.png" />
+When the video ends, the top 10 high scores are shown and the whole sequence loops.
 <img style="width: 50%; height: auto;" alt="High Scores" src="https://github.com/Paufs2007/Metal-slug/blob/main/Metal%20Slug%20Intro%20Sequence/High%20Scores.png" />
 # HUD
 
-
-![](https://github.com/Paufs2007/Metal-slug/blob/main/Metal%20Slug%20Intro%20Sequence/Gameplay.png)
 
 
 
