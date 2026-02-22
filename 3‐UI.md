@@ -1,7 +1,7 @@
 # Starting Sequence
 The game starts whith an introductory sequence, first the NEO·GEO logo flips into frame inverted and flips again smoothly, "MAX 330 MEGA PRO-GEAR SPEC" appears below it, followed by "SNK" in blue and a different style.
 <img style="width: 50%; height: auto;" alt="NEO·GEO" src="https://github.com/Paufs2007/Metal-slug/blob/main/Metal%20Slug%20Intro%20Sequence/NEO%C2%B7GEO.png" />
-Then the difficulty level and the coins inserted are displayed at the bottom, a blinking INSERT COIN message appears with a short sequence of a metal slug swapping between a crane shot of it driving and a close-up of its minigun shooting.
+Then the difficulty level and the coins inserted are displayed at the bottom as LEVEL-XX and CREDITS   XX, a blinking INSERT COIN message appears with a short sequence of a metal slug swapping between a crane shot of it driving and a close-up of its minigun shooting.
 <img style="width: 50%; height: auto;" alt="Crane up" src="https://github.com/Paufs2007/Metal-slug/blob/main/Metal%20Slug%20Intro%20Sequence/Crane%20up.png" />
 finally, it shows the shell being loaded into the main canon from the inside and the canon shooting from the outside, the shot works as a transition to a wall inpacted by the shot and the title of the game ("SUPER VEHICLE-001 METAL SLUG TM") slides into frame, followed by "© 1996 NAZCA CORPORATION". 
 <img style="width: 50%; height: auto;" alt="Game Title" src="https://github.com/Paufs2007/Metal-slug/blob/main/Metal%20Slug%20Intro%20Sequence/Game%20Title.png" />
