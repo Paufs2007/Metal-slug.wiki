@@ -1,5 +1,5 @@
 # Starting Sequence
-The game starts whith an introductory sequence, first the NEO·GEO logo flips into frame inverted, it flips again smoothly and "MAX 330 MEGA PRO-GEAR SPEC" appears below, followed by "SNK" in blue and a different style.
+The game starts whith an introductory sequence, first the NEO·GEO logo flips into frame inverted and flips again smoothly, "MAX 330 MEGA PRO-GEAR SPEC" appears below it, followed by "SNK" in blue and a different style.
 <img style="width: 50%; height: auto;" alt="NEO·GEO" src="https://github.com/Paufs2007/Metal-slug/blob/main/Metal%20Slug%20Intro%20Sequence/NEO%C2%B7GEO.png" />
 Then the difficulty level and the coins inserted are displayed at the bottom, a blinking INSERT COIN message appears with a short sequence of a metal slug swapping between a crane shot of it driving and a close-up of its minigun shooting.
 <img style="width: 50%; height: auto;" alt="Crane up" src="https://github.com/Paufs2007/Metal-slug/blob/main/Metal%20Slug%20Intro%20Sequence/Crane%20up.png" />
