@@ -21,6 +21,7 @@
 
 ### arcade: 
 
+
 character: Moving to the left and the right is done with the joystick, all the other actions are done with 4 different buttons. 
 * A: Shoot
 * B: Jump
