@@ -10,7 +10,7 @@ If you don't press anything for some time, a video starts playing showing perfec
 When the video ends, the top 10 high scores are shown and the whole sequence loops.
 <img style="width: 50%; height: auto;" alt="High Scores" src="https://github.com/Paufs2007/Metal-slug/blob/main/Metal%20Slug%20Intro%20Sequence/High%20Scores.png" />
 # HUD
-Once you start playing, you can see an number on top of a bar and 1UP=X in the left corner, followed by "ARMS" 
+Once you start playing, you can see an number on top of a bar and 1UP=X in the left corner followed by "ARMS" and "BOMB" and numbers under each (or a lemniscate in case you don't have a weapone equiped), in the midle of the screen there's a timer, and in the right side there's eather 
 
 
 
