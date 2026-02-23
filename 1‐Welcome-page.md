@@ -2,8 +2,9 @@
 
 <img style="width: 10; height: auto;" alt="logo explota" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20welcome%20page/logo%20explota%20(1)%20(1).png" />
 
+_Explota Studio Logo_
 
-
+# Tema photo
 
 # METAL-SLUG
 ***
