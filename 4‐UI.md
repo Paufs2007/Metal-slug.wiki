@@ -14,6 +14,7 @@ Once you start playing, you can see an number on top of a bar and 1UP=X in the l
 
 ![](https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20ui/HUD%201.png)
 
+
 ![](https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20ui/HUD%202.png)
 
 
