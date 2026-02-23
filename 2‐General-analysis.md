@@ -12,15 +12,15 @@ Metal Slug is frequently compared to other iconic games in the genre:
 
 [**• Contra:**](https://en.wikipedia.org/wiki/Contra_(video_game)) Often cited as the game's primary contemporary and influence.
 
-<img style="width: 50%; height: auto;" alt="NEO·GEO" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20general%20analysis/contra%20gameplay%20bo.png" />
+<img width="800" alt="NEO·GEO" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20general%20analysis/contra%20gameplay%20bo.png">
 
 [**• GunForce 2:**](https://en.wikipedia.org/wiki/GunForce_II) This game served as a direct inspiration for Metal Slug; in fact, they were developed by almost the same team.
 
-<img style="width: 50%; height: auto;" alt="NEO·GEO" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20general%20analysis/gun%20force%202%20gameplay.png" />
+<img width="800" alt="NEO·GEO" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20general%20analysis/gun%20force%202%20gameplay.png">
 
 [**• Gunstar Heroes:**](https://en.wikipedia.org/wiki/Gunstar_Heroes) Some players find the style of Metal Slug more reminiscent of this title than of Contra.
 
-<img style="width: 50%; height: auto;" alt="NEO·GEO" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20general%20analysis/gunstar%20heroes%20gameplay.png" />
+<img width="800" alt="NEO·GEO" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20general%20analysis/gunstar%20heroes%20gameplay.png">
 
 **• Other titles:** Other less relevant inspirations were [Midnight Resistance](https://en.wikipedia.org/wiki/Midnight_Resistance), [Contra: Hard Corps](https://en.wikipedia.org/wiki/Contra:_Hard_Corps), [Contra III](https://en.wikipedia.org/wiki/Contra_III:_The_Alien_Wars) as similar and notable games within the same genre.
 
