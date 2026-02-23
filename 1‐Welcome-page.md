@@ -7,13 +7,13 @@ Metal-slug is a shooter focused on the war between "the regular army" and "the r
 
 ***
 Group Members:
-> Emma Riera: Emma-Riera
+> Emma Riera: Emma-Riera - Art
 
-> Aidan Jake: AidanJake 
+> Aidan Jake: AidanJake - Design 
 
-> Pau Fornons: Paufs2007
+> Pau Fornons: Paufs2007 - QA/Programer
 
-> Bernat Déu: Bernatusac
+> Bernat Déu: Bernatusac - Programer/Managment
 
 ***
 
