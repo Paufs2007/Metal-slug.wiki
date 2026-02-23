@@ -4,7 +4,7 @@
 
 _Explota Studio Logo_
 
-# Tema photo
+# Team photo
 
 # METAL-SLUG
 ***
