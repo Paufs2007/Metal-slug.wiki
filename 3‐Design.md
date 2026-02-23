@@ -1,4 +1,5 @@
-## narrative structure
+## narrative structure:
+The game follows a story of war and rebelion 
 
 
 ## analysis of each level:
