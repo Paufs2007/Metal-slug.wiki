@@ -48,7 +48,7 @@ The game debuted in 1996 across three primary Neo Geo formats:
 
 **• [Neo Geo AES](https://en.wikipedia.org/wiki/Neo_Geo) (Home System):** May 24, 1996.
 
-<img src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20general%20analysis/Neo%20Geo%20AES.png" width: 20; height: 30;/>
+<img style="width: 50%; height: auto;" alt="NEO·GEO" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20general%20analysis/Neo%20Geo%20AES.png" />
 
 **• [Neo Geo CD](https://en.wikipedia.org/wiki/Neo_Geo_CD):** July 5, 1996.
 
