@@ -34,7 +34,7 @@ The game was developed by [Nazca Corporation](https://en.wikipedia.org/wiki/Nazc
 
 The game debuted in 1996 across three primary Neo Geo formats:
 
-**• Arcade (MVS):** April 18 or 19, 1996.
+**• [Arcade ](https://en.wikipedia.org/wiki/Arcade_Archives)(MVS):** April 18 or 19, 1996.
 
 **• [Neo Geo AES](https://en.wikipedia.org/wiki/Neo_Geo) (Home System):** May 24, 1996.
 
