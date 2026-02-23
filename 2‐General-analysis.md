@@ -22,7 +22,7 @@ Metal Slug is frequently compared to other iconic games in the genre:
 
 ### **Original Creators and Development:**
 
-The game was developed by [Nazca Corporation](https://en.wikipedia.org/wiki/Nazca_Corporation), a company formed by former employees of [Irem](https://en.wikipedia.org/wiki/Irem). The team used their experience on games like [GunForce 2](https://en.wikipedia.org/wiki/GunForce_II) to push the technical limits of the [Neo Geo hardware](https://en.wikipedia.org/wiki/Neo_Geo_CD).
+The game was developed by [Nazca Corporation](https://en.wikipedia.org/wiki/Nazca_Corporation) wich then merged with [SNK](https://en.wikipedia.org/wiki/SNK), a company formed by former employees of [Irem](https://en.wikipedia.org/wiki/Irem). The team used their experience on games like [GunForce 2](https://en.wikipedia.org/wiki/GunForce_II) to push the technical limits of the [Neo Geo hardware](https://en.wikipedia.org/wiki/Neo_Geo_CD).
 
 **• Key Staff:** The project was produced by Takashi Nishiyama. It was designed by Kazuma Kujo and Meeher, with additional design work by T. Ouki and Akio Susumu. The iconic soundtrack was composed by Takushi Hiyamuta.
 
@@ -46,12 +46,12 @@ Following its arcade success, Metal Slug was ported to numerous platforms, often
 
 **• Early Ports (1997):** It was released for the Sega Saturn (April 1997), which required a 1 MB RAM expansion cartridge to handle the heavy animations. A PlayStation port followed in August 1997, developed by Ukiyotei.
 
-**• Unique Game Modes:** The Neo Geo CD and Saturn versions introduced a "Combat School" mode, while the PlayStation version included "Another Story" (plot-based minigames) and an art gallery.
+**• Unique Game Modes:** The [Neo Geo CD](https://en.wikipedia.org/wiki/Neo_Geo_CD) and [Sega Saturn](Neo Geo CD) versions introduced a "Combat School" mode, while the PlayStation version included "Another Story" (plot-based minigames) and an art gallery.
 
-**• Compilations:** The game is featured in the Metal Slug Anthology (Wii, PS2, PSP) and SNK Arcade Classics Vol. 1.
+**• Compilations:** The game is featured in the [Metal Slug Anthology](https://en.wikipedia.org/wiki/Metal_Slug_Anthology) ([Wii](https://en.wikipedia.org/wiki/Wii), [PS2](https://en.wikipedia.org/wiki/PlayStation_2), [PSP](https://en.wikipedia.org/wiki/PlayStation_Portable)) and [SNK Arcade Classics Vol. 1](https://en.wikipedia.org/wiki/SNK_Arcade_Classics_Vol._1).
 
 **• Modern Platforms:** It has been re-released digitally for Microsoft Windows (Steam), the Wii Virtual Console, PlayStation Network, and through the Arcade Archives series on PS4, Xbox One, and Nintendo Switch.
 
 **• Mobile:** A wireless version was released for iOS and Android in 2012 by DotEmu.
 
-**• Cancelled Versions:** A version for the Game Boy Advance was announced by SNK Playmore and Atari but was eventually cancelled.
+**• Cancelled Versions:** A version for the [Game Boy Advance](https://en.wikipedia.org/wiki/Game_Boy_Advance) was announced by SNK Playmore and Atari but was eventually cancelled.
