@@ -44,15 +44,15 @@ The game debuted in 1996 across three primary Neo Geo formats:
 
 **• [Arcade ](https://en.wikipedia.org/wiki/Arcade_Archives)(MVS):** April 18 or 19, 1996.
 
-<img style="width: 50%; height: auto;" alt="NEO·GEO" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20general%20analysis/arcade%20mvs.png" />
+<img width="200" alt="NEO·GEO" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20general%20analysis/arcade%20mvs.png">
 
 **• [Neo Geo AES](https://en.wikipedia.org/wiki/Neo_Geo) (Home System):** May 24, 1996.
 
-<img width="400" alt="NEO·GEO" src="https://raw.githubusercontent.com/Paufs2007/Metal-slug/main/imatges%20general%20analysis/Neo%20Geo%20AES.png">
+<img width="300" alt="NEO·GEO" src="https://raw.githubusercontent.com/Paufs2007/Metal-slug/main/imatges%20general%20analysis/Neo%20Geo%20AES.png">
 
 **• [Neo Geo CD](https://en.wikipedia.org/wiki/Neo_Geo_CD):** July 5, 1996.
 
-<img style="width: 50%; height: auto;" alt="NEO·GEO" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20general%20analysis/neo%20geo%20cd.png" />
+<img width="300" alt="NEO·GEO" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20general%20analysis/neo%20geo%20cd.png">
 
 ### **History of Versions and Ports:**
 
