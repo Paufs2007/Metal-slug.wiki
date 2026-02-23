@@ -1,4 +1,4 @@
-<img style="width: 10%; height: 10%;" alt="logo explota" src="https://github.com/Paufs2007/Metal-slug/blob/main/Metal%20Slug%20Intro%20Sequence/logo%20explota.png" />
+<img style="width: 0.1%; height: 0.1%;" alt="logo explota" src="https://github.com/Paufs2007/Metal-slug/blob/main/Metal%20Slug%20Intro%20Sequence/logo%20explota.png" />
 
 
 
