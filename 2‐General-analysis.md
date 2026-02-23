@@ -44,9 +44,9 @@ The game debuted in 1996 across three primary Neo Geo formats:
 
 Following its arcade success, Metal Slug was ported to numerous platforms, often with new features:
 
-**• Early Ports (1997):** It was released for the [Sega Saturn](Neo Geo CD) (April 1997), which required a 1 MB RAM expansion cartridge to handle the heavy animations. A [PlayStation](https://en.wikipedia.org/wiki/PlayStation_(console)) port followed in August 1997, developed by Ukiyotei.
+**• Early Ports (1997):** It was released for the [Sega Saturn](https://en.wikipedia.org/wiki/Sega_Saturn) and the [Neo Geo CD](https://en.wikipedia.org/wiki/Neo_Geo_CD) (April 1997), which required a 1 MB RAM expansion cartridge to handle the heavy animations. A [PlayStation](https://en.wikipedia.org/wiki/PlayStation_(console)) port followed in August 1997, developed by Ukiyotei.
 
-**• Unique Game Modes:** The [Neo Geo CD](https://en.wikipedia.org/wiki/Neo_Geo_CD) and [Sega Saturn](Neo Geo CD) versions introduced a "Combat School" mode, while the [PlayStation](https://en.wikipedia.org/wiki/PlayStation_(console)) version included "Another Story" (plot-based minigames) and an art gallery.
+**• Unique Game Modes:** The [Neo Geo CD](https://en.wikipedia.org/wiki/Neo_Geo_CD) and [Sega Saturn](https://en.wikipedia.org/wiki/Sega_Saturn) versions introduced a "Combat School" mode, while the [PlayStation](https://en.wikipedia.org/wiki/PlayStation_(console)) version included "Another Story" (plot-based minigames) and an art gallery.
 
 **• Compilations:** The game is featured in the [Metal Slug Anthology](https://en.wikipedia.org/wiki/Metal_Slug_Anthology) ([Wii](https://en.wikipedia.org/wiki/Wii), [PS2](https://en.wikipedia.org/wiki/PlayStation_2), [PSP](https://en.wikipedia.org/wiki/PlayStation_Portable)) and [SNK Arcade Classics Vol. 1](https://en.wikipedia.org/wiki/SNK_Arcade_Classics_Vol._1).
 
