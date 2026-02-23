@@ -41,7 +41,7 @@ character: Moving to the left and the right is done with arrows, all the other a
 * X: Grenades (limited ammo)
 
 Vehicle: Moving to the left and the right is done with the arrows, all the other actions are done with 3 different buttons.
-* Z: Vulcan cannon 
+* Z: Vulcan gun
 * Up arrow: Jump
 * X: Cannon (limited ammo)
 
