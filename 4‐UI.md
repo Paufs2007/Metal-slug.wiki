@@ -18,3 +18,4 @@ In the midle of the screen there's a timer, and in the right side there's eather
 <img style="width: 50%; height: auto;" alt="HUD" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20ui/HUD.png" />
 In the lower left corner there's nothign, but as soon as you touch a rescued prisoner a small orange silhouette of a person will apear (this stacks for as many prisoners as you recapture), and as soon as you die, all the silhouettes will disapear.
 <img width="900" alt="Recaptured prisoner" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20ui/Recaptured%20prisoner.png" />
+
