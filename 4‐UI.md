@@ -12,7 +12,7 @@ When the video ends, the top 10 high scores are shown and the whole sequence loo
 # HUD
 Once you start playing, you can see an number on top of a bar and 1UP=X in the left corner followed by "ARMS" and "BOMB" and numbers under each (or a lemniscate in case you don't have a weapone equiped).
 <img width="900" alt="P1" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20ui/P1.png">
-The bar is inactive until you enter a metal slug or other vehicle, then it fills in orange and serves as it's health bar, emptying gradually as you take damage. (Also, the BOMB message is replaced by CANON when in a metal slug)
+The bar is inactive until you enter a metal slug or other vehicle, then it fills in orange and serves as it's health bar, emptying gradually as you take damage. (Also, the BOMB message is replaced by CANNON when in a metal slug)
 <img width=900 alt="Metal slug HP" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20ui/Metal%20slug%20HP.png" />
 In the midle of the screen there's a timer, and in the right side there's eather a blinking PUSH START message for a second player to join, or the same as the left side for the second player.
 <img style="width: 50%; height: auto;" alt="HUD" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20ui/HUD.png" />
