@@ -11,9 +11,7 @@ When the video ends, the top 10 high scores are shown and the whole sequence loo
 <img style="width: 50%; height: auto;" alt="High Scores" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20ui/High%20Scores.png" />
 # HUD
 Once you start playing, you can see an number on top of a bar and 1UP=X in the left corner followed by "ARMS" and "BOMB" and numbers under each (or a lemniscate in case you don't have a weapone equiped).
-
-<img style="width: 100%; height: auto;" alt="HUD" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20ui/P1.png" />
-
+<img width="800" alt="NEO·GEO" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20ui/P1.png">
 In the midle of the screen there's a timer, and in the right side there's eather a blinking PUSH START message for a second player to join, or the same as the left side for the second player.
 <img style="width: 50%; height: auto;" alt="HUD" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20ui/HUD.png" />
 
