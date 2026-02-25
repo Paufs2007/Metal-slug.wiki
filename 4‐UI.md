@@ -16,6 +16,6 @@ The bar is inactive until you enter a metal slug or other vehicle, then it fills
 <img width=900 alt="Metal slug HP" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20ui/Metal%20slug%20HP.png" />
 In the middle of the screen there's a timer, and in the right side there's either a blinking PUSH START message for a second player to join, or the same as the left side for the second player.
 <img style="width: 50%; height: auto;" alt="HUD" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20ui/HUD.png" />
-In the lower left corner there's nothign, but as soon as you touch a rescued prisoner a small orange silhouette of a person will apear (this stacks for as many prisoners as you recapture), and as soon as you die, all the silhouettes will disapear.
+And finally, in the lower left corner there's nothign, but as soon as you touch a rescued prisoner a small orange silhouette of a person will apear (this stacks for as many prisoners as you recapture), and as soon as you die, all the silhouettes will disapear.
 <img width="900" alt="Recaptured prisoner" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20ui/Recaptured%20prisoner.png" />
 
