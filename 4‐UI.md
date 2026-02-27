@@ -19,4 +19,9 @@ In the middle of the screen there's a timer, and in the right side there's eithe
 And finally, in the lower left corner there's nothign, but as soon as you touch a rescued prisoner a small orange silhouette of a person will apear (this stacks for as many prisoners as you recapture), and as soon as you die, all the silhouettes will disapear.
 <img width="900" alt="Recaptured prisoner" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20ui/Recaptured%20prisoner.png" />
 # GAME OVER
-
+If you die and you have no more lives, both in the uper left corner (where your player information used to be) and big in the center of the screen, a message apears that says "CONTINUE?" followed by a 10 second timer, if two players are playing, the continue message apears just in the dead players information with no timer.
+<img width="900" alt="Continue" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20ui/Continue.png" />
+When it reaches 0, the uper left message is replaced by Game Over, the message in the middle of the screen banishes and everything fades to red.
+<img width="900" alt="red" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20ui/red.png" />
+Finaly showing an image of tank traks over sand, a military helmet and Game Over writen in the sand.
+<img width="900" alt="Game Over" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20ui/Game%20Over" />
