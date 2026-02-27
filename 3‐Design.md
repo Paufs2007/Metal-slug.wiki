@@ -4,6 +4,7 @@ The game follows, after the union of the world to create the "regular army" a fo
 ## analysis of each level:
 
 ### lv1:
+![fondo lv 1](https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20design/lv1/MetalSlug-Mission1.png)
 
 ### lv2:
 
