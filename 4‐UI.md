@@ -28,5 +28,5 @@ Finaly showing an image of tank traks over sand, a military helmet and Game Over
 If your score was in the top 10, before the fade to red, the uper left messafe changes to the position out of 10 you earned and a blinking "A", you can change that leter and lock it in to show up to 3, and that name will be tied to your score for others to see.
 <img width="900" alt="name" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20ui/name.png" />
 After the Game Over, the High score list shows up again, updated with your results if you managed to beat someones score.
-<img width="900" alt="Game Hing Score" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20ui/Game%20Hing%20Score.png" />
+<img width="900" alt="Game Hing Scores" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20ui/Game%20Hing%20Scores.png" />
 
