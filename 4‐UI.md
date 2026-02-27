@@ -24,4 +24,4 @@ If you die and you have no more lives, both in the uper left corner (where your 
 When it reaches 0, the uper left message is replaced by Game Over, the message in the middle of the screen banishes and everything fades to red.
 <img width="900" alt="red" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20ui/red.png" />
 Finaly showing an image of tank traks over sand, a military helmet and Game Over writen in the sand.
-<img width="900" alt="Game Over" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20ui/Game%20Over" />
+<img width="900" alt="Game Over" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20ui/Game%20Over.png" />
