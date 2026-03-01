@@ -28,6 +28,7 @@ Group Members:
 ### ÍNDEX
 **1.** [General Analysis](https://github.com/Paufs2007/Metal-slug/wiki/1%E2%80%90General-analysis)
 > **1,1.**[General Analysis](https://github.com/Paufs2007/Metal-slug/wiki/1%E2%80%90General-analysis)
+
 > **1,2.**[General Analysis](https://github.com/Paufs2007/Metal-slug/wiki/1%E2%80%90General-analysis)
 
 **2.** [Design](https://github.com/Paufs2007/Metal-slug/wiki/2%E2%80%90Design)
