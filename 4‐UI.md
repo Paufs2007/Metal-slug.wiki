@@ -29,5 +29,4 @@ If your score was in the top 10, before the fade to red, the uper left messafe c
 <img width="900" alt="name" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20ui/name.png" />
 After the Game Over, the High score list shows up again, updated with your results if you managed to beat someones score.
 <img width="900" alt="Game High Scores" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20ui/Game%20High%20Scores.png" />
-#Mision complete
-
+And if you manage to survive, reach the end of the level and defeat the boss, 
