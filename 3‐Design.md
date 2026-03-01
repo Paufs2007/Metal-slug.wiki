@@ -29,9 +29,9 @@ _ enemis/ boses
 
 ## lv6:
 
-# gameplay
+# Gameplay
 
-# controls
+# Controls
 
 ## Arcade: 
 
