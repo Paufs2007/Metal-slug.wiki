@@ -4,6 +4,8 @@ The game follows, after the union of the world to create the "regular army" a fo
 # Analysis of each level:
 
 ## lv1:
+### Vehicles:
+SV-001
 ### Power ups/ Weapons:
 * Left prisoner → medal
 * Right prisoner → Heavy machine gun 
@@ -16,18 +18,125 @@ The game follows, after the union of the world to create the "regular army" a fo
 
 
 
-_ enemis/ boses 
+### Enemies/ Bosses:
+* Enemies:
+* `Rebel infantry`
+`R-Shobu`
+`Girida-O`
+* Boss: **Tetsuyuki**
+
 - colition layout
 
 ## lv2:
+### Vehicles:
+SV-001
+### Power ups/ Weapons:
+* Left prisoner → medal
+* Right prisoner → Small medal
+* Alone prisoner → Heavy machine gun 
+* Alone prisoner → Bomb Crate
+* Both prisoners → Small medal
+* Both prisoners → Heavy machine gun
+* Left Prisoner → Bomb crate
+* Right Prisoner → Rocket launcher
+### Enemies/ Bosses:ç
+* Enemies:
+* `Rebel infanrty`
+`Di-Cokka`
+`Hammer-Yang`
+`Eaca-B`
+* Mid Boss: Mini-Bata
+* Boss: **Hairbuster Riberts**
 
 ## lv3:
+### Vehicles:
+SV-001
+### Power ups/ Weapons:
+* Left prisoner → medal
+* Right prisoner → Heavy machine gun 
+* Alone prisoner → Heavy machine gun 
+* Alone prisoner → Bomb Crate
+* Both prisoners → Small medal
+* Both prisoners → Small medal
+* Left Prisoner → Bomb crate
+* Right Prisoner → Rocket launcher
+### Enemies/ Bosses:
+* Enemies:
+* `Rebel infanrty`
+` R-Shobu`
+` Iron Iso`
+` Di-Cokka`
+` Girida-O`
+
+* Mid Boss: Allen O'Neil
+* Boss: **Tani Oh**
 
 ## lv4:
+### Vehicles:
+SV-001
+### Power ups/ Weapons:
+* Left prisoner → Heavy machine gun 
+* Right prisoner → Heavy machine gun 
+* Alone prisoner → Small medal
+* Alone prisoner → Bomb Crate
+* Both prisoners → Small medal
+* Both prisoners → Bomb crate
+* Left Prisoner → Small medal
+* Right Prisoner → Rocket launcher
+### Enemies/ Bosses:
+* Enemies:
+* `Rebel infantry `
+`Bull Chan`
+`Di-Cokka`
+`Melty Honey`
+`Turrets`
+* Boss: **Shoe & Karn**
 
 ## lv5:
+### Vehicles:
+SV-001
+### Power ups/ Weapons:
+* Left prisoner → medal
+* Right prisoner → Heavy machine gun 
+* Alone prisoner → medal
+* Alone prisoner → Heavy machine gun
+* Both prisoners → Rocket launcher
+* Both prisoners → Small medal
+* Left Prisoner → Bomb crate
+* Right Prisoner → Rocket launcher
+### Enemis/ Bosses:
+*Enemies:
+* `Rebel infantry`
+`Girida-O`
+`Flying Tara`
+`R-Shobu`
+`Landseek`
+`Shoe & Karn`
+* Boss:**Iron Nokana**
 
 ## lv6:
+### Vehicles:
+SV-001
+### Power ups/ Weapons:
+* Left prisoner → medal
+* Right prisoner → Small medal
+* Alone prisoner → Heavy machine gun 
+* Alone prisoner → Bomb Crate
+* Both prisoners → Small medal
+* Both prisoners → Bomb crate
+* Left Prisoner → Heavy machine gun 
+* Right Prisoner → Rocket launcher
+### Enemis/ Bosses:
+*Enemies:
+* Rebel infantry
+Iron iso
+Dararin Dara Dara
+Di-Cokka
+Girida-O
+Eaca-B
+Flying Tara
+R-Shobu
+* Boss: **Hi-Do**
 
 # Gameplay
 
