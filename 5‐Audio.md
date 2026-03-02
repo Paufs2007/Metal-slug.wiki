@@ -8,4 +8,5 @@
 | Stage Clear | 06.-Stage-Clear | <img width="500" height="322" alt="image" src="https://github.com/user-attachments/assets/3989a0ae-3c43-46f3-ac5a-80547c335d09" /> |
 | Stage 2 | 07. Stage 2 | <img width="500" height="322" alt="image" src="https://github.com/user-attachments/assets/c5effb0c-f0da-4496-b3dd-005e0fab110c" /> |
 | Stage 3 | 08. Stage 3 | <img width="500" height="322" alt="image" src="https://github.com/user-attachments/assets/9c9118c7-fc67-41e0-9018-33c589bdd53d" /> |
+| Stage 4 | 09. Stage 4 | <img width="320" height="224" alt="image" src="https://github.com/user-attachments/assets/6ee956e3-42d3-4536-93c4-2579a75376c7" /> |
 
