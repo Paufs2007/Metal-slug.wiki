@@ -35,3 +35,4 @@ And plus 100000 if you recaptured at least 10 prisoners, displayed with a messag
 <img width="900" alt="mission complete recap2" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20ui/mission%20complete%20recap2.png" /> 
 Followed by a massage that reads "MISSION X COMPLETE" (being X the current level) before starting the next mission.
 <img width="900" alt="mission complete" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20ui/mission%20complete.png" />
+# End Credits
