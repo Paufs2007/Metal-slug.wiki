@@ -33,7 +33,8 @@ Group Members:
 
 **2.** [Design](https://github.com/Paufs2007/Metal-slug/wiki/3%E2%80%90Design)
 > **2,1.**[Narrative](https://github.com/Paufs2007/Metal-slug/wiki/3%E2%80%90Design)
-> **2,2**[Level Analisis](https://github.com/Paufs2007/Metal-slug/wiki/3%E2%80%90Design)
+> **2,2**[Level Analisis](https://github.com/Paufs2007/Metal-slug/wiki/3%E2%80%90Design#analysis-of-each-level)
+> **2,3**[Controls](url)
 
 **4.** [UI](https://github.com/Paufs2007/Metal-slug/wiki/4%E2%80%90UI)
 >**4,1.** [Starting sequence](https://github.com/Paufs2007/Metal-slug/wiki/4%E2%80%90UI#starting-sequence)
