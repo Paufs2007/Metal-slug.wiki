@@ -39,6 +39,8 @@ Group Members:
 
 >**3,2.** [HUD](https://github.com/Paufs2007/Metal-slug/wiki/3%E2%80%90UI#HUD)
 
+>**3,3.** [Game Over](https://github.com/Paufs2007/Metal-slug/wiki/3%E2%80%90UI#Game-Over)
+
 **4.** [Audio](https://github.com/Paufs2007/Metal-slug/wiki/4%E2%80%90Audio)
 
 **5.** [Art](https://github.com/Paufs2007/Metal-slug/wiki/5%E2%80%90Art)
