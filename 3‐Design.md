@@ -7,24 +7,24 @@ The game follows, after the union of the world to create the "regular army" a fo
 ### Vehicles:
 SV-001
 ### Power ups/ Weapons:
-* Left prisoner → medal
-* Right prisoner → Heavy machine gun 
-* Alone prisoner → Heavy machine gun 
-* Alone prisoner → Bomb Crate
-* Both prisoners → Small medal
-* Both prisoners → Small medal
-* Left Prisoner → Bomb crate
-* Right Prisoner → Rocket launcher
-
-
+| **Powerup** | **Description** | **Image** |
+| :---: | :---: |:---:|
+| Medal | Score Boost |
+| Heavy machine gun | Rapid spread of bullets, that while shooting can be moved bi angeling the gun |
+| Heavy machine gun | Rapid spread of bullets, that while shooting can be moved bi angeling the gun |
+| Small Medal | Score Boost |
+| Small Medal | Score Boost |
+|Flame Shot|Fires a stream of fire|
+|Flame Shot|Fires a stream of fire|
+|Rocket launcher|Fires a rocket were the explosion deals extra damage|
 
 ### Enemies/ Bosses:
-* Enemies:
-* `Rebel infantry`
-`R-Shobu`
-`Girida-O`
-* Boss: **Tetsuyuki**
-
+| **Powerup** | **Description** | **Image** |
+| :---: | :---: |:---:|
+|Rebel Infantry|Foot Soldiers|
+|R-Shobu|Atack Helicopters|
+|Girida-O|Battle Tank|
+|**Tetsuyuki**|
 - colition layout
 
 ## lv2:
