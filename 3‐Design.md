@@ -10,8 +10,8 @@ SV-001
 | **Powerup** | **Description** | **Image** |
 | :---: | :---: |:---:|
 | Medal | Score Boost |
-| Heavy machine gun | Rapid spread of bullets, that while shooting can be moved bi angeling the gun |
-| Heavy machine gun | Rapid spread of bullets, that while shooting can be moved bi angeling the gun |
+| Heavy machine gun | Rapid spread of bullets, that while shooting can be moved bi angeling the gun |![HMG](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Eri_with_heavy_machine_gun.png)
+| Heavy machine gun | Rapid spread of bullets, that while shooting can be moved bi angeling the gun |![HMG](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Eri_with_heavy_machine_gun.png)
 | Small Medal | Score Boost |
 | Small Medal | Score Boost |
 |Flame Shot|Fires a stream of fire|
@@ -21,8 +21,8 @@ SV-001
 ### Enemies/ Bosses:
 | **Powerup** | **Description** | **Image** |
 | :---: | :---: |:---:|
-|Rebel Infantry|Foot Soldiers|
-|R-Shobu|Atack Helicopters|
+|Rebel Infantry|Foot Soldiers|![foot soldier](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/soldier.png)
+|R-Shobu|Atack Helicopters|![helicopter](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Rshobu.png)
 |Girida-O|Battle Tank|
 |**Tetsuyuki**|
 - colition layout
