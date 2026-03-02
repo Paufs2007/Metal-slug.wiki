@@ -34,12 +34,12 @@ Group Members:
 **2.** [Design](https://github.com/Paufs2007/Metal-slug/wiki/2%E2%80%90Design)
 > **2,1.**[Controls](https://github.com/Paufs2007/Metal-slug/wiki/3%E2%80%90Design#controls)
 
-**3.** [UI](https://github.com/Paufs2007/Metal-slug/wiki/3%E2%80%90UI)
->**3,1.** [Starting sequence](https://github.com/Paufs2007/Metal-slug/wiki/3%E2%80%90UI#starting-sequence)
+**4.** [UI](https://github.com/Paufs2007/Metal-slug/wiki/4%E2%80%90UI)
+>**4,1.** [Starting sequence](https://github.com/Paufs2007/Metal-slug/wiki/4%E2%80%90UI#starting-sequence)
 
->**3,2.** [HUD](https://github.com/Paufs2007/Metal-slug/wiki/3%E2%80%90UI#HUD)
+>**4,2.** [HUD](https://github.com/Paufs2007/Metal-slug/wiki/4%E2%80%90UI#HUD)
 
->**3,3.** [Game Over](https://github.com/Paufs2007/Metal-slug/wiki/4%E2%80%90UI#game-over)
+>**4,3.** [Game Over](https://github.com/Paufs2007/Metal-slug/wiki/4%E2%80%90UI#game-over)
 
 **4.** [Audio](https://github.com/Paufs2007/Metal-slug/wiki/4%E2%80%90Audio)
 
