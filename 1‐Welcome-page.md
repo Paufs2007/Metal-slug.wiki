@@ -26,7 +26,7 @@ Group Members:
 ***
 
 ### ÍNDEX
-**1.** [General Analysis](https://github.com/Paufs2007/Metal-slug/wiki/1%E2%80%90General-analysis)
+**1.** [General Analysis](https://github.com/Paufs2007/Metal-slug/wiki/2%E2%80%90General-analysis)
 > **1,1.**[Genre and similar Games](https://github.com/Paufs2007/Metal-slug/wiki/2‐General-analysis#genre-and-similar-games)
 
 > **1,2.**[Creators and Development](https://github.com/Paufs2007/Metal-slug/wiki/2‐General-analysis#original-creators-and-development)
