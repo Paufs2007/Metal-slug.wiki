@@ -14,17 +14,17 @@ SV-001
 | Heavy machine gun | Rapid spread of bullets, that while shooting can be moved bi angeling the gun |![HMG](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Eri_with_heavy_machine_gun.png)
 | Small Medal | Score Boost |
 | Small Medal | Score Boost |
-|Flame Shot|Fires a stream of fire|
-|Flame Shot|Fires a stream of fire|
-|Rocket launcher|Fires a rocket were the explosion deals extra damage|
+|Flame Shot|Fires a stream of fire|![fire](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Flame_shot_Eri.png)
+|Flame Shot|Fires a stream of fire|![fire](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Flame_shot_Eri.png)
+|Rocket launcher|Fires a rocket were the explosion deals extra damage|![rocket](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Bigrocketlauncher.png)
 
 ### Enemies/ Bosses:
-| **Powerup** | **Description** | **Image** |
+| **Enemies** | **Description** | **Image** |
 | :---: | :---: |:---:|
 |Rebel Infantry|Foot Soldiers|![foot soldier](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/soldier.png)
 |R-Shobu|Atack Helicopters|![helicopter](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Rshobu.png)
-|Girida-O|Battle Tank|
-|**Tetsuyuki**|
+|Girida-O|Battle Tank|![Tank](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Giridao.png)
+|**Tetsuyuki**| **Fortified Fallen Bomber**|![tetsuyuki](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Tetsuyukianim.png)
 - colition layout
 
 ## lv2:
@@ -39,14 +39,15 @@ SV-001
 * Both prisoners → Heavy machine gun
 * Left Prisoner → Bomb crate
 * Right Prisoner → Rocket launcher
-### Enemies/ Bosses:ç
-* Enemies:
-* `Rebel infanrty`
-`Di-Cokka`
-`Hammer-Yang`
-`Eaca-B`
-* Mid Boss: Mini-Bata
-* Boss: **Hairbuster Riberts**
+
+| **Enemies** | **Description** | **Image** |
+| :---: | :---: |:---:|
+|Rebel infanrty|Foot soldier|![soldier](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/RebelBazooka.png)
+|Di-Cokka|Main Tank|![tank](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Dicokka.png)
+|Hammer-Yang|Boat|![boat](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Hammeryang.png)
+|Eaca-B|Main Bomber|![Bomber](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Eaca-R.png)
+|_Mini-Bata_|_Tank on train tracks_|![Tank](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Minibata.png)
+|**Hairbuster Riberts**|**Heavy Bomber**|![HB](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Riberts.png)
 
 ## lv3:
 ### Vehicles:
@@ -61,15 +62,16 @@ SV-001
 * Left Prisoner → Bomb crate
 * Right Prisoner → Rocket launcher
 ### Enemies/ Bosses:
-* Enemies:
-* `Rebel infanrty`
-` R-Shobu`
-` Iron Iso`
-` Di-Cokka`
-` Girida-O`
+| **Enemies** | **Description** | **Image** |
+| :---: | :---: |:---:|
+|Rebel infanrty| soldiers|![soldier](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/soldat.png)
+|R-Shobu|atack helicopter|![helicopter](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Rshobu.png)
+|Iron Iso|tank|![tank](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Iron.png)
+|Di-Cokka|Main Tank|![tank](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Dicokka.png)
+|Girida-O|Battle Tank|![Tank](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Giridao.png)
+|_Allen O'Neil_|General soldier|![soldier](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Allen.png)
+|**Tani Oh**|**self-propelled artillery**|![self-propelled artillery](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Tanioh.png)
 
-* Mid Boss: Allen O'Neil
-* Boss: **Tani Oh**
 
 ## lv4:
 ### Vehicles:
@@ -84,13 +86,15 @@ SV-001
 * Left Prisoner → Small medal
 * Right Prisoner → Rocket launcher
 ### Enemies/ Bosses:
-* Enemies:
-* `Rebel infantry `
-`Bull Chan`
-`Di-Cokka`
-`Melty Honey`
-`Turrets`
-* Boss: **Shoe & Karn**
+| **Enemies** | **Description** | **Image** |
+| :---: | :---: |:---:|
+|Rebel infantry| soldiers|![soldat](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/soldat%203.png)
+|Bull Chan| tank|![tank](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/bull%20chain.png)
+|Di-Cokka|Main Tank|![tank](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Dicokka.png)
+|Melty Honey|Tank|![tank](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Meltyhoney.png)
+|Turrets| Turret|![Tuerret](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Turrets.png)
+|**Shoe & Karn**|**Atack Tank**|![tank](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Shoekarn.png)
+
 
 ## lv5:
 ### Vehicles:
