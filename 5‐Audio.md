@@ -1,3 +1,4 @@
 | **Level** | **Music**| **Image of when it starts** |
 | :---: | :---: | :---: |
 | Intro Neo-Geo| 01.-Neo-Geo-Logo | <img width="500" height="322" alt="image" src="https://github.com/user-attachments/assets/66c3fd70-f6ce-4734-9f09-4450463070ca" /> |
+| Nazca-Logo | 02.-TITLE-_Opening_-_-Nazca-Logo | <img width="290" height="114" alt="logo nazca corporation" src="https://github.com/user-attachments/assets/3c5a1b6d-a16c-4146-afb1-7e86fea65815" /> |
