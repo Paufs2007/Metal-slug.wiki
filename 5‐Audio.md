@@ -7,4 +7,5 @@
 | Boss Stage | 05. Boss Stage  | <img width="500" height="322" alt="image" src="https://github.com/user-attachments/assets/9210d202-4bf7-47cb-b191-ebb4c7a91d71" /> |
 | Stage Clear | 06.-Stage-Clear | <img width="500" height="322" alt="image" src="https://github.com/user-attachments/assets/3989a0ae-3c43-46f3-ac5a-80547c335d09" /> |
 | Stage 2 | 07. Stage 2 | <img width="500" height="322" alt="image" src="https://github.com/user-attachments/assets/c5effb0c-f0da-4496-b3dd-005e0fab110c" /> |
+| Stage 3 | 08. Stage 3 | <img width="1299" height="1025" alt="image" src="https://github.com/user-attachments/assets/9c9118c7-fc67-41e0-9018-33c589bdd53d" /> |
 
