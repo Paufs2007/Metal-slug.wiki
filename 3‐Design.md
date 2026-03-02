@@ -144,7 +144,7 @@ R-Shobu
 
 ## Arcade: 
 
-<img width="400" alt="NEO·GEO" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges%20welcome%20page/controls.jpg">
+<img width="400" alt="NEO·GEO" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20welcome%20page/controls.jpg">
 
 character: Moving to the left and the right is done with the joystick, all the other actions are done with 4 different buttons. 
 * A: Shoot
