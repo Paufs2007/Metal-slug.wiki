@@ -152,6 +152,7 @@ Here are all the soundeffects used within the game. You will find them in MP3 fi
 * [man_yelling (1).mp3](https://github.com/Paufs2007/Metal-slug/blob/main/MS1_mp3/SE/ADPCM_A/man_yelling%20(1).mp3)
 * [man_yelling (2).mp3](https://github.com/Paufs2007/Metal-slug/blob/main/MS1_mp3/SE/ADPCM_A/man_yelling%20(2).mp3)
 * [man_yelling (3).mp3](https://github.com/Paufs2007/Metal-slug/blob/main/MS1_mp3/SE/ADPCM_A/man_yelling%20(3).mp3)
+* [man_yelling (4).mp3](https://github.com/Paufs2007/Metal-slug/blob/main/MS1_mp3/SE/ADPCM_A/man_yelling%20(4).mp3)
 
 ## MS1 - ADPCM_B
 
