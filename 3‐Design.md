@@ -61,7 +61,7 @@ SV-001
 * Both prisoners → Small medal
 |Small Medal|Score Boost 
 * Left Prisoner → Bomb crate
-* Right Prisoner → Rocket launcher
+|Rocket launcher|Fires a rocket were the explosion deals extra damage
 ### Enemies/ Bosses:
 | **Enemies** | **Description** | **Image** |
 | :---: | :---: |:---:|
