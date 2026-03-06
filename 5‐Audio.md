@@ -1,8 +1,8 @@
 # Game content
-* Game music 
-* SFX: List of effects:
-  * [MS1 - ADPCM_A]()
-  * [MS1 - ADPCM_B]()
+* [Game music](https://github.com/Paufs2007/Metal-slug/wiki/5%E2%80%90Audio#game-content)
+* [SFX: List of effects:](https://github.com/Paufs2007/Metal-slug/wiki/5%E2%80%90Audio/_edit#sfx-list-of-effects)
+  * [MS1 - ADPCM_A](https://github.com/Paufs2007/Metal-slug/wiki/5%E2%80%90Audio/_edit#ms1---adpcm_a)
+  * [MS1 - ADPCM_B](https://github.com/Paufs2007/Metal-slug/wiki/5%E2%80%90Audio/_edit#ms1---adpcm_a)
 
 # Game music
 
@@ -23,3 +23,12 @@ Click [here](https://github.com/Paufs2007/Metal-slug/tree/main/audios) to view t
 | Final Scene |[12. Final Scene 1P.mp3](https://github.com/Paufs2007/Metal-slug/blob/main/audios/12.%20Final%20Scene%201P.mp3)| <img width="500" height="322" alt="image" src="https://github.com/user-attachments/assets/2daddc49-8a04-41b8-af75-32b10c543491" /> |
 | Final Scene 2P |[13. Final Scene 1P.mp3](https://github.com/Paufs2007/Metal-slug/blob/main/audios/12.%20Final%20Scene%202P.mp3)| <img width="500" height="322" alt="image" src="https://github.com/user-attachments/assets/2daddc49-8a04-41b8-af75-32b10c543491" /> |
 | Game Over | [14. Game Over.ogg](https://github.com/Paufs2007/Metal-slug/blob/main/audios/14.%20Game%20Over.ogg) |<img width="500" height="322" alt="image" src="https://github.com/user-attachments/assets/e1f5fe9a-1469-4278-b359-50339252f5c4" /> |
+
+# SFX: List of effects:
+
+Here are all the soundeffects used within the game. You will find them in MP3 files so you will need to download the audios to be able to hear them.
+- Click [here](https://github.com/Paufs2007/Metal-slug/tree/main/MS1_mp3/SE) to be linked to the folder containing all sound effects.
+
+## MS1 - ADPCM_A
+
+## MS1 - ADPCM_B
