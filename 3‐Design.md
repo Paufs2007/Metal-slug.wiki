@@ -92,7 +92,7 @@ SV-001
 |Bull Chan| tank|![tank](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/bull%20chain.png)
 |Di-Cokka|Main Tank|![tank](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Dicokka.png)
 |Melty Honey|Tank|![tank](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Meltyhoney.png)
-|Turrets| Turret|![Tuerret](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Turrets.png)
+|Anti arircraft| Anti arircraft|![Tuerret](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Turrets.png)
 |**Shoe & Karn**|**Atack Tank**|![tank](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Shoekarn.png)
 
 
@@ -109,14 +109,15 @@ SV-001
 * Left Prisoner → Bomb crate
 * Right Prisoner → Rocket launcher
 ### Enemis/ Bosses:
-*Enemies:
-* `Rebel infantry`
-`Girida-O`
-`Flying Tara`
-`R-Shobu`
-`Landseek`
-`Shoe & Karn`
-* Boss:**Iron Nokana**
+| **Enemies** | **Description** | **Image** |
+| :---: | :---: |:---:|
+|Rebel infantry| Soldiers|![Soldier with minigun](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/RebelMinigun.png)
+|Girida-O|Battle Tank|![Tank](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Giridao.png)
+|flying Tara|light bomber|![plain](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/flying%20tara.png)
+|R-Shobu|Atack helicopter|![helicopter](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Rshobu.png)
+|Landseek|Truck|![truck](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/landsee.png)
+|Shoe & Karn|Atack Tank|![tank](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Shoekarn.png)
+|**Iron Nokana**|**Armored truck**|![tank](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Nokana.png)
 
 ## lv6:
 ### Vehicles:
@@ -131,16 +132,16 @@ SV-001
 * Left Prisoner → Heavy machine gun 
 * Right Prisoner → Rocket launcher
 ### Enemis/ Bosses:
-*Enemies:
-* Rebel infantry
-Iron iso
-Dararin Dara Dara
-Di-Cokka
-Girida-O
-Eaca-B
-Flying Tara
-R-Shobu
-* Boss: **Hi-Do**
+| **Enemies** | **Description** | **Image** |
+| :---: | :---: |:---:|
+|Iron Iso|tank|![tank](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Iron.png)
+|Dararin Dara Dara|Tank|![tank](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Dararindaradara.png)
+|Di-Cokka|Main Tank|![tank](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Dicokka.png)
+|Girida-O|Battle Tank|![Tank](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Giridao.png)
+|Eaca-B|Main Bomber|![Bomber](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Eaca-R.png)
+|flying Tara|light bomber|![plain](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/flying%20tara.png)
+|R-Shobu|Atack helicopter|![helicopter](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Rshobu.png)
+| **Hi-Do**|**Atack Helicopter**|![helicopter](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Hi-Do.png)
 
 # Gameplay
 
