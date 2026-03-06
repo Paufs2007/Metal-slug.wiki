@@ -1,6 +1,6 @@
 | **Level** | **Music**| **Image of when it starts** |
 | :---: | :---: | :---: |
-| Intro Neo-Geo| 01.-Neo-Geo-Logo | <img width="500" height="322" alt="image" src="https://github.com/user-attachments/assets/66c3fd70-f6ce-4734-9f09-4450463070ca" /> |
+| Intro Neo-Geo| [01.-Neo-Geo-Logo](https://github.com/Paufs2007/Metal-slug/blob/main/audios/01.-Neo-Geo-Logo.ogg) | <img width="500" height="322" alt="image" src="https://github.com/user-attachments/assets/66c3fd70-f6ce-4734-9f09-4450463070ca" /> |
 | Nazca-Logo | 02.-TITLE-_Opening_-_-Nazca-Logo | <img width="290" height="114" alt="logo nazca corporation" src="https://github.com/user-attachments/assets/3c5a1b6d-a16c-4146-afb1-7e86fea65815" /> |
 | Operation Explanation| 03. Operation Explanation, Ranking | <img width="500" height="322" alt="image" src="https://github.com/user-attachments/assets/44fe94d6-8ac8-418d-858f-4d4b87806509" /> | 
 | Stage 1 | 04.-Stage-1 |<img width="500" height="322" alt="image" src="https://github.com/user-attachments/assets/89cc6f53-853b-4ac4-9d7a-15ff89fe451a" />|
