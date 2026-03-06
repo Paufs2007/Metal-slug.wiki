@@ -7,17 +7,16 @@ The game follows, after the union of the world to create the "regular army" a fo
 ### Vehicles:
 SV-001
 ### Power ups/ Weapons:
-| **Powerup** | **Description** | **Image** |
+| **Powerup** | **Description** 
 | :---: | :---: |:---:|
-| Medal | Score Boost |
-| Heavy machine gun | Rapid spread of bullets, that while shooting can be moved bi angeling the gun |![HMG](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Eri_with_heavy_machine_gun.png)
-| Heavy machine gun | Rapid spread of bullets, that while shooting can be moved bi angeling the gun |![HMG](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Eri_with_heavy_machine_gun.png)
-| Small Medal | Score Boost |
-| Small Medal | Score Boost |
-|Flame Shot|Fires a stream of fire|![fire](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Flame_shot_Eri.png)
-|Flame Shot|Fires a stream of fire|![fire](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Flame_shot_Eri.png)
-|Rocket launcher|Fires a rocket were the explosion deals extra damage|![rocket](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Bigrocketlauncher.png)
-
+|Medal|Score Boost 
+| Heavy machine gun | Rapid spread of bullets, that while shooting can be moved bi angling the gun 
+| Heavy machine gun | Rapid spread of bullets, that while shooting can be moved bi angling the gun 
+|Small Medal|Score Boost 
+|Small Medal|Score Boost 
+|Flame Shot|Fires a stream of fire
+|Flame Shot|Fires a stream of fire
+|Rocket launcher|Fires a rocket were the explosion deals extra damage
 ### Enemies/ Bosses:
 | **Enemies** | **Description** | **Image** |
 | :---: | :---: |:---:|
@@ -31,14 +30,16 @@ SV-001
 ### Vehicles:
 SV-001
 ### Power ups/ Weapons:
-* Left prisoner → medal
-* Right prisoner → Small medal
-* Alone prisoner → Heavy machine gun 
+|Medal|Score Boost 
+|Small Medal|Score Boost 
+| Heavy machine gun | Rapid spread of bullets, that while shooting can be moved bi angling the gun 
 * Alone prisoner → Bomb Crate
-* Both prisoners → Small medal
-* Both prisoners → Heavy machine gun
+|Small Medal|Score Boost 
+|Small Medal|Score Boost 
+| Heavy machine gun | Rapid spread of bullets, that while shooting can be moved bi angling the gun 
+| Heavy machine gun | Rapid spread of bullets, that while shooting can be moved bi angling the gun 
 * Left Prisoner → Bomb crate
-* Right Prisoner → Rocket launcher
+|Rocket launcher|Fires a rocket were the explosion deals extra damage
 
 | **Enemies** | **Description** | **Image** |
 | :---: | :---: |:---:|
@@ -53,12 +54,12 @@ SV-001
 ### Vehicles:
 SV-001
 ### Power ups/ Weapons:
-* Left prisoner → medal
-* Right prisoner → Heavy machine gun 
-* Alone prisoner → Heavy machine gun 
+|Medal|Score Boost 
+| Heavy machine gun | Rapid spread of bullets, that while shooting can be moved bi angling the gun
+| Heavy machine gun | Rapid spread of bullets, that while shooting can be moved bi angling the gun 
 * Alone prisoner → Bomb Crate
 * Both prisoners → Small medal
-* Both prisoners → Small medal
+|Small Medal|Score Boost 
 * Left Prisoner → Bomb crate
 * Right Prisoner → Rocket launcher
 ### Enemies/ Bosses:
