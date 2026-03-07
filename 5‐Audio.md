@@ -21,7 +21,7 @@ Click [here](https://github.com/Paufs2007/Metal-slug/tree/main/audios) to view t
 | Stage 5 | [10. Stage 5](https://github.com/Paufs2007/Metal-slug/blob/main/audios/08.%20Stage%205.mp3) | <img width="500" height="322" alt="image" src="https://github.com/user-attachments/assets/d2f5164a-02dc-462f-a975-f38cf2bf6ee5" /> |
 | Final Stage | [11. Stage 6](https://github.com/Paufs2007/Metal-slug/blob/main/audios/08.%20Stage%206.mp3) | <img width="500" height="322" alt="image" src="https://github.com/user-attachments/assets/1feefc8b-4b08-4484-9ea1-b3511aef7eb8" /> |
 | Final Scene |[12. Final Scene 1P.mp3](https://github.com/Paufs2007/Metal-slug/blob/main/audios/12.%20Final%20Scene%201P.mp3)| <img width="500" height="322" alt="image" src="https://github.com/user-attachments/assets/2daddc49-8a04-41b8-af75-32b10c543491" /> |
-| Final Scene 2P |[13. Final Scene 1P.mp3](https://github.com/Paufs2007/Metal-slug/blob/main/audios/12.%20Final%20Scene%202P.mp3)| <img width="500" height="322" alt="image" src="https://github.com/user-attachments/assets/2daddc49-8a04-41b8-af75-32b10c543491" /> |
+| Final Scene 2P |[13. Final Scene 2P.mp3](https://github.com/Paufs2007/Metal-slug/blob/main/audios/13.%20Final%20Scene%202P.mp3)| <img width="500" height="322" alt="image" src="https://github.com/user-attachments/assets/2daddc49-8a04-41b8-af75-32b10c543491" /> |
 | Game Over | [14. Game Over.ogg](https://github.com/Paufs2007/Metal-slug/blob/main/audios/14.%20Game%20Over.ogg) |<img width="500" height="322" alt="image" src="https://github.com/user-attachments/assets/e1f5fe9a-1469-4278-b359-50339252f5c4" /> |
 
 # SFX: List of effects:
