@@ -120,7 +120,7 @@ Here are all the soundeffects used within the game. You will find them in MP3 fi
 * [explosions_destruction (4).mp3](https://github.com/Paufs2007/Metal-slug/blob/main/MS1_mp3/SE/ADPCM_A/explosions_destruction%20(4).mp3)
 * [explosions_destruction (5).mp3](https://github.com/Paufs2007/Metal-slug/blob/main/MS1_mp3/SE/ADPCM_A/explosions_destruction%20(5).mp3)
 * [explosions_destruction (6).mp3](https://github.com/Paufs2007/Metal-slug/blob/main/MS1_mp3/SE/ADPCM_A/explosions_destruction%20(6).mp3)
-* [explosions_destruction (7).mp3](https://github.com/Paufs2007/Metal-slug/blob/main/MS1_mp3/SE/ADPCM_A/explosions_destruction%20(7).mp3
+* [explosions_destruction (7).mp3](https://github.com/Paufs2007/Metal-slug/blob/main/MS1_mp3/SE/ADPCM_A/explosions_destruction%20(7).mp3)
 * [explosions_destruction (8).mp3](https://github.com/Paufs2007/Metal-slug/blob/main/MS1_mp3/SE/ADPCM_A/explosions_destruction%20(8).mp3)
 * [explosions_destruction (9).mp3](https://github.com/Paufs2007/Metal-slug/blob/main/MS1_mp3/SE/ADPCM_A/explosions_destruction%20(9).mp3)
 * [falmes.mp3](https://github.com/Paufs2007/Metal-slug/blob/main/MS1_mp3/SE/ADPCM_A/falmes.mp3)
