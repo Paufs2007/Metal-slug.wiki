@@ -294,7 +294,7 @@ Here are all the soundeffects used within the game. You will find them in MP3 fi
 * [random_sounds_music (30).mp3](https://github.com/Paufs2007/Metal-slug/blob/main/MS1_mp3/SE/ADPCM_B/random_sounds_music%20(30).mp3)
 * [random_sounds_music (31).mp3](https://github.com/Paufs2007/Metal-slug/blob/main/MS1_mp3/SE/ADPCM_B/random_sounds_music%20(31).mp3)
 * [random_sounds_music (4).mp3](https://github.com/Paufs2007/Metal-slug/blob/main/MS1_mp3/SE/ADPCM_B/random_sounds_music%20(4).mp3)
-*[random_sounds_music (5).mp3](https://github.com/Paufs2007/Metal-slug/blob/main/MS1_mp3/SE/ADPCM_B/random_sounds_music%20(5).mp3)
+* [random_sounds_music (5).mp3](https://github.com/Paufs2007/Metal-slug/blob/main/MS1_mp3/SE/ADPCM_B/random_sounds_music%20(5).mp3)
 * [random_sounds_music (6).mp3](https://github.com/Paufs2007/Metal-slug/blob/main/MS1_mp3/SE/ADPCM_B/random_sounds_music%20(6).mp3)
 * [random_sounds_music (7).mp3](https://github.com/Paufs2007/Metal-slug/blob/main/MS1_mp3/SE/ADPCM_B/random_sounds_music%20(7).mp3)
 * [random_sounds_music (8).mp3](https://github.com/Paufs2007/Metal-slug/blob/main/MS1_mp3/SE/ADPCM_B/random_sounds_music%20(8).mp3)
