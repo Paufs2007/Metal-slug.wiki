@@ -46,7 +46,17 @@ Group Members:
 
 >**4,3.** [Game Over](https://github.com/Paufs2007/Metal-slug/wiki/4%E2%80%90UI#game-over)
 
-**4.** [Audio](https://github.com/Paufs2007/Metal-slug/wiki/4%E2%80%90Audio)
+**5.** [Audio](https://github.com/Paufs2007/Metal-slug/wiki/5%E2%80%90Audio)
 
-**5.** [Art](https://github.com/Paufs2007/Metal-slug/wiki/5%E2%80%90Art)
+>**5,1.** [Game content](https://github.com/Paufs2007/Metal-slug/wiki/5%E2%80%90Audio#game-content)
+
+>**5,2.** [Game music](https://github.com/Paufs2007/Metal-slug/wiki/5%E2%80%90Audio#game-music)
+
+>**5,3.** [SFX: List of effects:](https://github.com/Paufs2007/Metal-slug/wiki/5%E2%80%90Audio#sfx-list-of-effects)
+
+>**5,4.** [MS1 - ADPCM_A](https://github.com/Paufs2007/Metal-slug/wiki/5%E2%80%90Audio#ms1---adpcm_a)
+
+>**5,5.** [MS1 - ADPCM_B](https://github.com/Paufs2007/Metal-slug/wiki/5%E2%80%90Audio#ms1---adpcm_b)
+
+**6.** [Art](https://github.com/Paufs2007/Metal-slug/wiki/5%E2%80%90Art)
 
