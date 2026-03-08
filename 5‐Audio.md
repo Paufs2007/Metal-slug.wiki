@@ -244,7 +244,7 @@ Here are all the soundeffects used within the game. You will find them in MP3 fi
 * [you're_mincemeat.mp3](https://github.com/Paufs2007/Metal-slug/blob/main/MS1_mp3/SE/ADPCM_A/you're_mincemeat.mp3)
 
 ## MS1 - ADPCM_B
-* [Gong.mp3]()
+* [Gong.mp3](https://github.com/Paufs2007/Metal-slug/blob/main/MS1_mp3/SE/ADPCM_B/Gong.mp3)
 * [drums (1).mp3](https://github.com/Paufs2007/Metal-slug/blob/main/MS1_mp3/SE/ADPCM_B/drums%20(1).mp3)
 * [drums (2).mp3](https://github.com/Paufs2007/Metal-slug/blob/main/MS1_mp3/SE/ADPCM_B/drums%20(2).mp3)
 * [drums (3).mp3](https://github.com/Paufs2007/Metal-slug/blob/main/MS1_mp3/SE/ADPCM_B/drums%20(3).mp3)
