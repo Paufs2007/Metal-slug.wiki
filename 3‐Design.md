@@ -7,11 +7,12 @@ The game follows, after the union of the world to create the "regular army" a fo
 ### Vehicles:
 SV-001
 ### Power ups/ Weapons:
-| **Powerup** | **Description** 
-| :---: | :---: |:---:|
-|Medal|Score Boost 
-| Heavy machine gun | Rapid spread of bullets, that while shooting can be moved bi angling the gun 
-| Heavy machine gun | Rapid spread of bullets, that while shooting can be moved bi angling the gun 
+
+Medal->Score Boost 
+
+Heavy machine gun -> Rapid spread of bullets, that while shooting can be moved bi angling the gun 
+
+Heavy machine gun -> Rapid spread of bullets, that while shooting can be moved bi angling the gun
 |Small Medal|Score Boost 
 |Small Medal|Score Boost 
 |Flame Shot|Fires a stream of fire
