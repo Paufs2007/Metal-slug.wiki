@@ -147,6 +147,16 @@ SV-001
 
 # Gameplay
 
+## Playable characters:
+* ### Player 1: Marchrius "Marco" Dennis Rossi, is the main charater of the game which makes him player 1, the only character abalable to play as one person. 
+*###  Player 2: Tarmicle "Tarma" Roving III is the second main character of the game, this makes him player 2 when two people are playing at the same time. 
+
+## Non playable characters:
+* ### General Donald Morden: Old general of the regular army and lider of the rebelion, this makes him the villain of the game and the person that is nedded to stop. 
+* ### Allen O'Neil: Allen is one of the bosses in one of the mitions, he is a high ranking oficer of the rebelion and one of Mordens right hands. 
+
+## Rules: The playar has to constantly shoot the soldiers in order to advance and be able to destroy the machines from the rebelion. While doing this task there is a need to save prisoners that are found arround the map in order to gain more points and powerups.
+
 # Controls
 
 ## Arcade: 
