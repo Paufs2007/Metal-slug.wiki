@@ -46,7 +46,7 @@ Group Members:
 
 >**4,3.** [Game Over](https://github.com/Paufs2007/Metal-slug/wiki/4%E2%80%90UI#game-over)
 
->**4,4.** [Game Over](https://github.com/Paufs2007/Metal-slug/wiki/4%E2%80%90UI#End-game)
+>**4,4.** [End Credits](https://github.com/Paufs2007/Metal-slug/wiki/4%E2%80%90UI#End-Credits)
 
 **5.** [Audio](https://github.com/Paufs2007/Metal-slug/wiki/5%E2%80%90Audio)
 
