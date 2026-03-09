@@ -46,4 +46,4 @@ And finally, a cinematic is played of a soldier throwing a paper plane over all 
 <img width="900" alt="mission complete" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20ui/fin.png" />
 <img width="900" alt="mission complete" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20ui/end%204.png" />
 Then the game starts over, showing the high scores and going back the the main menu so it can be played again from the begining.
-<img width="900" alt="mission complete" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20ui/Game%20high%20scores.png" />
+<img width="900" alt="mission complete" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20ui/Game%20High%20Scores.png" />
