@@ -2,9 +2,10 @@
 
 
 ## Mood analysis:
-Even though you play as the goverment fighting against the resistance, the game transmits David vs Goliath, with clear resemblance betwen the rebels and the Nazis.
+Metal slug is a high-octane action game with massive boss battles and chaotic run'n gun gameplay, it's even shown in the covers with the main character armed with so many weapones some are falling off him.
 <img width="794" height="817" alt="image" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges/Imatges%20concept%20art/cover.jpg" />
 <img width="819" height="819" alt="image" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges/Imatges%20concept%20art/cover%202.png" />
+Even though you play as the goverment fighting against the resistance, the game transmits a David vs Goliath mood, with clear resemblance betwen the rebels and the Nazis.
 <img width="430" height="298" alt="image" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges/Imatges%20concept%20art/1.jpg" />
 <img width="347" height="313" alt="image" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges/Imatges%20concept%20art/2.jpg" />
 <img width="387" height="283" alt="image" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges/Imatges%20concept%20art/3.png" />
