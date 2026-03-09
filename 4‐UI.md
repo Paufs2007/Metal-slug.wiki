@@ -36,8 +36,14 @@ And plus 100000 if you recaptured at least 10 prisoners, displayed with a messag
 Followed by a massage that reads "MISSION X COMPLETE" (being X the current level) before starting the next mission.
 <img width="900" alt="mission complete" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20ui/mission%20complete.png" />
 # End Credits
-Once you beat the final mission, 
-
+Once you beat the final mission, instead of loading a new level or looping to the first, you get a similar screen to the game over one that says "MISSION ALL OVER!".
 <img width="900" alt="mission complete" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20ui/end%201.png" />
+Followed by information for each player of all through out the game like the times you lost all lives and continued with another credit, all the prisoners you recaptured, the total score, and if your score is within the top 10, you can choose three leters to display your name for other players to see.
 <img width="900" alt="mission complete" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20ui/end%202.png" />
+And finally, a cinematic is played of a soldier throwing a paper plane over all the levels while the credits roll.
 <img width="900" alt="mission complete" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20ui/end%203.png" />
+<img width="900" alt="mission complete" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20ui/credits.png" />
+<img width="900" alt="mission complete" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20ui/fin.png" />
+<img width="900" alt="mission complete" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20ui/end%204.png" />
+Then the game starts over, showing the high scores and going back the the main menu so it can be played again from the begining.
+<img width="900" alt="mission complete" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20ui/Game%20high%20scores.png" />
