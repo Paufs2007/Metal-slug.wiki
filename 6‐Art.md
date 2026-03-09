@@ -3,7 +3,7 @@
 
 ## Mood analysis:
 <img width="1024" height="1024" alt="image" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges/Imatges%20concept%20art/cover.jpg" />
-<img width="1024" height="1024" alt="image" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges/Imatges%20concept%20art/cover%202.jpg" />
+<img width="1024" height="1024" alt="image" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges/Imatges%20concept%20art/cover%202.png" />
 
 
 ## Sprites:
