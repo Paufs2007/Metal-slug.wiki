@@ -2,6 +2,7 @@
 
 
 ## Mood analysis:
+Even though you play as the goverment fighting against the resistance, the game transmits David vs Goliath, with clear resemblance betwen the rebels and the Nazis.
 <img width="794" height="817" alt="image" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges/Imatges%20concept%20art/cover.jpg" />
 <img width="819" height="819" alt="image" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges/Imatges%20concept%20art/cover%202.png" />
 <img width="430" height="298" alt="image" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges/Imatges%20concept%20art/1.jpg" />
