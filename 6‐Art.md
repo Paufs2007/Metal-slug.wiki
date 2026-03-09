@@ -67,7 +67,7 @@ This folder has two sub-folders one for each state of the slugs.
 **[Level 3:](https://github.com/Paufs2007/Metal-slug/blob/main/sprites/backgrounds/MetalSlug-Mission3.png)**
 <img width="375" height="320" alt="MetalSlug-Mission3" src="https://github.com/user-attachments/assets/9712e148-55e6-4ff8-834f-de38ae6bc809" />
 
-**[Level 4:]**
+**[Level 4:]()**
 
 **[Level 5:](https://github.com/Paufs2007/Metal-slug/blob/main/sprites/backgrounds/MetalSlug-Mission5.png)**
 <img width="1000" height="60" alt="MetalSlug-Mission5" src="https://github.com/user-attachments/assets/63368905-fd05-46f6-99d3-b8018ee5be92" />
