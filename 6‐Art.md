@@ -4,7 +4,7 @@
 
 ## Sprites:
 
-We organized our sprites in folders acording to each level and backgrounds, enemies, menus, npc, playable caracters, slugs and ui.
+We organized our sprites in folders acording to each level and enemies, menus and vfx, npc, playable caracters, slugs and ui.
 
 ### Levels:
 
@@ -21,6 +21,40 @@ We made a folder for each level of the game wich include the background and all 
 [Click Here](https://github.com/Paufs2007/Metal-slug/tree/main/sprites/lvl5) to see level 5 sprites.
 
 [Click Here](https://github.com/Paufs2007/Metal-slug/tree/main/sprites/lvl6) to see level 6 sprites.
+
+### Enemies:
+
+In this folder we put every single enemy sprite that appears in the game regarding of the level.
+
+[Click Here](https://github.com/Paufs2007/Metal-slug/tree/main/sprites) to see enemy sprites.
+
+### Menus and vfx:
+
+In this folder we put all the specific sprites besides the menus and main vfx.
+
+[Click Here](https://github.com/Paufs2007/Metal-slug/tree/main/sprites/menus%20i%20altres) to see menu and vfx sprites.
+
+### NPC:
+
+This folder has sub-folders that have the diferent types of npcs found in the game.
+
+[Click Here](https://github.com/Paufs2007/Metal-slug/tree/main/sprites/npc) to see npc sprites.
+
+### Playable Caracters:
+
+This folder has two sub-folders one for each playable caracter.
+
+[Click Here](https://github.com/Paufs2007/Metal-slug/tree/main/sprites/personatges%20jugables) to see the playable caracters sprites.
+
+### Slugs:
+
+This folder has two sub-folders one for each state of the slugs.
+
+[Click Here](https://github.com/Paufs2007/Metal-slug/tree/main/sprites/slugs) to see the slugs sprites.
+
+### UI:
+
+[Click Here](https://github.com/Paufs2007/Metal-slug/tree/main/imatges/imatges%20ui) to see the UI images.
 
 ## Level art:
 
