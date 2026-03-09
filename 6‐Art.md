@@ -58,15 +58,19 @@ This folder has two sub-folders one for each state of the slugs.
 
 ## Level art:
 
-**Level 1:**
+**[Level 1:](https://github.com/Paufs2007/Metal-slug/blob/main/sprites/backgrounds/MetalSlug-Mission1.png)**
 <img width="900" height="100" alt="MetalSlug-Mission1" src="https://github.com/user-attachments/assets/3132f7e4-6c8a-48fa-acee-956228192f8a" />
 
-**Level 2:**
+**[Level 2:](https://github.com/Paufs2007/Metal-slug/blob/main/sprites/backgrounds/MetalSlug-Mission2.png)**
+<img width="1000" height="150" alt="MetalSlug-Mission2" src="https://github.com/user-attachments/assets/c6ea4162-c276-4375-909d-ceb53e44b27b" />
 
-**Level 3:**
+**[Level 3:](https://github.com/Paufs2007/Metal-slug/blob/main/sprites/backgrounds/MetalSlug-Mission3.png)**
+<img width="375" height="320" alt="MetalSlug-Mission3" src="https://github.com/user-attachments/assets/9712e148-55e6-4ff8-834f-de38ae6bc809" />
 
-**Level 4:**
+**[Level 4:]**
 
-**Level 5:**
+**[Level 5:](https://github.com/Paufs2007/Metal-slug/blob/main/sprites/backgrounds/MetalSlug-Mission5.png)**
+<img width="1000" height="60" alt="MetalSlug-Mission5" src="https://github.com/user-attachments/assets/63368905-fd05-46f6-99d3-b8018ee5be92" />
 
-**Level 6:**
+**[Level 6:](https://github.com/Paufs2007/Metal-slug/blob/main/sprites/backgrounds/MetalSlug-FinalMission.png)**
+<img width="500" height="60" alt="MetalSlug-FinalMission" src="https://github.com/user-attachments/assets/084360bd-6fea-42dc-af1e-9e9189ba745e" />
