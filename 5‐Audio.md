@@ -29,7 +29,7 @@ Click [here](https://github.com/Paufs2007/Metal-slug/tree/main/audios) to view t
 Here are all the soundeffects used within the game. You will find them in MP3 files so you will need to download the audios to be able to hear them.
 - Click [here](https://github.com/Paufs2007/Metal-slug/tree/main/MS1_mp3/SE) to be linked to the folder containing all sound effects.
 
-## MS1 - ADPCM_A
+## MS1 - ADPCM_A (Adaptive Differential Pulse-Code Modulation)
 * [AHAHAHA_Man_dying.mp3](https://github.com/Paufs2007/Metal-slug/blob/main/MS1_mp3/SE/ADPCM_A/AHAHAHA_Man_dying.mp3)
 * [BRAAAAH_Man_yelling.mp3](https://github.com/Paufs2007/Metal-slug/blob/main/MS1_mp3/SE/ADPCM_A/BRAAAAH_Man_yelling.mp3)
 * [DOH.mp3](https://github.com/Paufs2007/Metal-slug/blob/main/MS1_mp3/SE/ADPCM_A/DOH.mp3)
