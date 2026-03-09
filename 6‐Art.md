@@ -59,7 +59,7 @@ This folder has two sub-folders one for each state of the slugs.
 ## Level art:
 
 **Level 1:**
-<img width="900" height="336" alt="MetalSlug-Mission1" src="https://github.com/user-attachments/assets/3132f7e4-6c8a-48fa-acee-956228192f8a" />
+<img width="900" height="100" alt="MetalSlug-Mission1" src="https://github.com/user-attachments/assets/3132f7e4-6c8a-48fa-acee-956228192f8a" />
 
 **Level 2:**
 
