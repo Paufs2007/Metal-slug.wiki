@@ -63,7 +63,7 @@ Heavy machine gun -> Rapid spread of bullets, that while shooting can be moved b
 |R-Shobu|Atack Helicopters|![helicopter](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Rshobu.png)
 |Girida-O|Battle Tank|![Tank](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Giridao.png)
 |**Tetsuyuki**| **Fortified Fallen Bomber**|![tetsuyuki](https://github.com/Paufs2007/Metal-slug/blob/main/imatges/imatges%20design/Tetsuyukianim.png)
-- colition layout
+
 
 ## lv2:
 ### Vehicles:
