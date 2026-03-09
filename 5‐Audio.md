@@ -1,8 +1,8 @@
 # Page content
 * [Game music](https://github.com/Paufs2007/Metal-slug/wiki/5%E2%80%90Audio#game-content)
 * [SFX: List of effects:](https://github.com/Paufs2007/Metal-slug/wiki/5%E2%80%90Audio#sfx-list-of-effects)
-  * [MS1 - ADPCM_A](https://github.com/Paufs2007/Metal-slug/wiki/5%E2%80%90Audio#ms1---adpcm_a)
-  * [MS1 - ADPCM_B](https://github.com/Paufs2007/Metal-slug/wiki/5%E2%80%90Audio#ms1---adpcm_b)
+  * [MS1 - ADPCM_A  (Adaptive Differential Pulse-Code Modulation) ](https://github.com/Paufs2007/Metal-slug/wiki/5%E2%80%90Audio#ms1---adpcm_a)
+  * [MS1 - ADPCM_B  (Adaptive Differential Pulse-Code Modulation) ](https://github.com/Paufs2007/Metal-slug/wiki/5%E2%80%90Audio#ms1---adpcm_b)
 
 # Game music
 
