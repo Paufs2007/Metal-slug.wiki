@@ -301,3 +301,5 @@ Here are all the soundeffects used within the game. You will find them in MP3 fi
 * [random_sounds_music (9).mp3](https://github.com/Paufs2007/Metal-slug/blob/main/MS1_mp3/SE/ADPCM_B/random_sounds_music%20(9).mp3)
 
 Click [here](https://github.com/Paufs2007/Metal-slug/wiki/5%E2%80%90Audio) to go back to the start of this wiki. Click [here](https://github.com/Paufs2007/Metal-slug/wiki) to go to the home page.
+
+We don't own any of the information or images of this wiki. Metal Slug and all of the content used for the wiki is the property of SNK. Every piece of content is used and can be used by anyone for non-commercial projects.
