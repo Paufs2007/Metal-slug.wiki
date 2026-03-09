@@ -1,7 +1,9 @@
 # Page Content:
 
+
 ## Mood analysis:
-<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/b35f5fb0-dc3f-4b4b-aafa-86bd84dda3ad" />
+<img width="1024" height="1024" alt="image" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges/Imatges%20concept%20art/cover.jpg" />
+<img width="1024" height="1024" alt="image" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges/Imatges%20concept%20art/cover%202.jpg" />
 
 
 ## Sprites:
