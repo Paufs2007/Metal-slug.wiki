@@ -2,12 +2,13 @@
 
 
 ## Mood analysis:
-<img width="1024" height="1024" alt="image" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges/Imatges%20concept%20art/cover.jpg" />
+<img width="430" height="298" alt="image" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges/Imatges%20concept%20art/cover.jpg" />
 <img width="1024" height="1024" alt="image" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges/Imatges%20concept%20art/cover%202.png" />
 <img width="1024" height="1024" alt="image" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges/Imatges%20concept%20art/1.jpg" />
 <img width="1024" height="1024" alt="image" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges/Imatges%20concept%20art/2.jpg" />
 <img width="1024" height="1024" alt="image" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges/Imatges%20concept%20art/3.png" />
 <img width="1024" height="1024" alt="image" src="https://github.com/Paufs2007/Metal-slug/blob/main/imatges/Imatges%20concept%20art/4.jpg" />
+
 ## Sprites:
 
 We organized our sprites in folders acording to each level and enemies, menus and vfx, npc, playable caracters, slugs and ui.
