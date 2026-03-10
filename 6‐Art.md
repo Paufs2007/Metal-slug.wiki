@@ -80,7 +80,6 @@ This folder has two sub-folders one for each state of the slugs.
 
 <img width="375" height="320" alt="MetalSlug-Mission3" src="https://github.com/user-attachments/assets/9712e148-55e6-4ff8-834f-de38ae6bc809" />
 
-**[Level 4:](https://github.com/Paufs2007/Metal-slug/tree/main/sprites/backgrounds)**
 
 **[Level 5:](https://github.com/Paufs2007/Metal-slug/blob/main/sprites/backgrounds/MetalSlug-Mission5.png)**
 
